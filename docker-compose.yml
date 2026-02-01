@@ -1,0 +1,31 @@
+services:
+  api-gateway:
+    build: ./api-gateway
+    container_name: api-gateway
+    ports:
+      - "3000:3000"
+    depends_on:
+      - user-service
+      - data-service
+    networks:
+      - micro-net
+
+  user-service:
+    build: ./user-service
+    container_name: user-service
+    ports:
+      - "3001:3001"
+    networks:
+      - micro-net
+
+  data-service:
+    build: ./data-service
+    container_name: data-service
+    ports:
+      - "3002:3002"
+    networks:
+      - micro-net
+
+networks:
+  micro-net:
+    driver: bridge

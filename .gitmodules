@@ -1,0 +1,9 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = git@github.com:subhranildas/api-gateway.git
+[submodule "user-service"]
+	path = user-service
+	url = git@github.com:subhranildas/user-service.git
+[submodule "data-service"]
+	path = data-service
+	url = git@github.com:subhranildas/data-service.git
